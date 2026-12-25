@@ -1,10 +1,10 @@
 # B3 - 25 bai tap lap trinh C++ co ban
 
-Repository nay chua bo 25 bai tap C++ duoc dong goi trong file `Chapter3_CPP_25_Bai_Co_Ban.zip`.
+Thu muc `B3/` chua day du 25 bai tap C++ duoc tach thanh 25 tep `.cpp` rieng biet.
 
 ## Su dung
-1. Tai file ZIP trong repository.
-2. Giai nen 25 tep `.cpp`.
-3. Mo thu muc bang Visual Studio Code va bien dich tung bai bang g++ (C++17).
+1. Mo repository bang Visual Studio Code hoac tai repository ve may.
+2. Mo tep `.cpp` tuong ung voi bai can lam trong thu muc `B3/`.
+3. Bien dich va chay tung tep rieng bang trinh bien dich C++ (vi du: g++ -std=c++17).
 
-Moi bai la mot chuong trinh doc lap, co ham `main()` rieng.
+Moi tep la mot chuong trinh doc lap va co ham `main()` rieng. Khong ghep ca 25 tep vao cung mot chuong trinh.
